@@ -194,9 +194,6 @@ if exist "%BACKUP_DIR%\tv_hklm_wow.reg" reg import "%BACKUP_DIR%\tv_hklm_wow.reg
 if exist "%BACKUP_DIR%\tv_hkcu.reg"     reg import "%BACKUP_DIR%\tv_hkcu.reg"     >nul 2>&1
 echo    Registry restored.
 
-:: Clean up temporary files
-rd /s /q "%TEMP_DIR%" >nul 2>&1
-
 :: ------------------------------------------------------------
 :: DONE
 :: ------------------------------------------------------------
